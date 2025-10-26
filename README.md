@@ -1,1 +1,2 @@
-# sfmlTamplate
+# sfmlTamplate for MSVC only
+
